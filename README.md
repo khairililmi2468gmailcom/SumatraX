@@ -1,16 +1,16 @@
 # SumatraX
 
-**Segera hadir.** Gerakan bersama untuk merekam dan melestarikan bahasa daerah di seluruh Sumatra.
+**Dalam persiapan.**
 
-SumatraX adalah kelanjutan dari [Bahsa AcehX](https://bahsa.acehx.com), tempat penutur asli membacakan, mendengarkan, dan menerjemahkan bahasa daerah. Di Bahsa AcehX sudah berjalan 14 bahasa daerah di Aceh. SumatraX akan membawa cara yang sama ke provinsi-provinsi lain di Sumatra.
+SumatraX adalah gerakan bersama untuk melestarikan seluruh bahasa daerah di Sumatra, termasuk bahasa yang terancam punah. Penutur asli akan merekam, mendengarkan, dan menuliskan bahasa ibunya, supaya bahasa-bahasa itu tetap hidup, dipelajari, dan diwariskan.
 
 ## Bahasa yang direncanakan
 
-Daftar awal ini akan terus bertambah bersama penutur dan mitra di setiap daerah.
+Daftar awal ini akan terus bertambah bersama penutur, peneliti, dan mitra di setiap daerah. Bahasa dengan penutur paling sedikit akan mendapat perhatian lebih dulu.
 
 | Provinsi | Bahasa daerah |
 |---|---|
-| Aceh (sudah berjalan) | Aceh, Gayo, Alas, Aneuk Jamee, Kluet, Singkil, Melayu Tamiang, Devayan, Sigulai, Simolol, Lekon, Haloban, Nias, Pakpak |
+| Aceh | Aceh, Gayo, Alas, Aneuk Jamee, Kluet, Singkil, Melayu Tamiang, Devayan, Sigulai, Simolol, Lekon, Haloban, Nias, Pakpak |
 | Sumatera Utara | Batak Toba, Batak Karo, Simalungun, Mandailing, Angkola, Melayu Deli, Pesisir Sibolga |
 | Sumatera Barat | Minangkabau, Mentawai |
 | Riau | Melayu Riau, Talang Mamak |
@@ -21,9 +21,6 @@ Daftar awal ini akan terus bertambah bersama penutur dan mitra di setiap daerah.
 | Bangka Belitung | Melayu Bangka, Melayu Belitung, Lom |
 | Lampung | Lampung Api, Lampung Nyo |
 
-## Cara ikut
+## Ikut terlibat
 
-Sambil menunggu SumatraX dibuka, kamu bisa mulai sekarang di [bahsa.acehx.com](https://bahsa.acehx.com).
-
-- **Penutur asli:** daftar dan rekam bahasa ibumu.
-- **Komunitas, sekolah, dan lembaga:** bergabung sebagai Mitra Pelestari Bahasa di [bahsa.acehx.com/mitra](https://bahsa.acehx.com/mitra).
+Kami mengundang penutur asli, komunitas, sekolah, kampus, dan lembaga di seluruh Sumatra untuk ikut sejak awal. Kabar selanjutnya akan diumumkan di repositori ini.
