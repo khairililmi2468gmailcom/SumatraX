@@ -18,11 +18,11 @@ Daftar awal ini akan terus bertambah bersama penutur, peneliti, dan mitra di set
 | Aceh | Aceh, Gayo, Alas, Kluet, Aneuk Jamee, Singkil, Melayu Tamiang, Devayan ⚠, Sigulai ⚠, Simolol, Lekon ⚠, Haloban ⚠, Nias, Pakpak |
 | Sumatera Utara | Batak Toba, Batak Karo, Simalungun, Pakpak Dairi, Mandailing, Angkola, Nias, Melayu Deli, Pesisir Sibolga, Lubu ⚠ |
 | Sumatera Barat | Minangkabau, Mentawai |
-| Riau | Melayu Riau, Talang Mamak, Duano ⚠ |
-| Kepulauan Riau | Melayu Kepulauan Riau, Duano ⚠ |
+| Riau | Melayu Riau, Talang Mamak, Sakai, Bonai, Duano ⚠ |
+| Kepulauan Riau | Melayu Kepulauan Riau, Orang Laut, Duano ⚠ |
 | Jambi | Melayu Jambi, Kerinci, Orang Rimba (Anak Dalam) ⚠, Duano ⚠ |
-| Bengkulu | Rejang, Serawai, Lembak, Enggano ⚠, Muko-Muko, Pekal ⚠, Kaur, Nasal ⚠ |
-| Sumatera Selatan | Musi dan Melayu Palembang, Komering, Ogan, Besemah, Lembak, Haji |
+| Bengkulu | Rejang, Serawai, Lembak, Melayu Bengkulu, Muko-Muko, Kaur, Enggano ⚠, Pekal ⚠, Nasal ⚠ |
+| Sumatera Selatan | Musi dan Melayu Palembang, Komering, Ogan, Besemah, Lematang, Kayu Agung, Pedamaran, Lembak, Haji |
 | Bangka Belitung | Melayu Bangka, Melayu Belitung, Lom ⚠, Sekak (Loncong) ⚠ |
 | Lampung | Lampung Api, Lampung Nyo |
 
